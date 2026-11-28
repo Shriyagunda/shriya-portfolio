@@ -215,3 +215,31 @@
     }
 }
 
+
+/* Professional experience clickable links */
+
+.experience-card a.experience-link {
+    color: #f2b36f;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    transition: color 0.2s ease;
+}
+
+.experience-card a.experience-link:hover {
+    color: #ffffff;
+}
+
+.experience-card .company-link {
+    text-decoration: none;
+}
+
+.experience-card .link-label {
+    margin-left: 8px;
+    font-size: 0.85em;
+}
+
+.experience-card li .experience-link {
+    display: inline-block;
+    margin-left: 6px;
+}
