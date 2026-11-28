@@ -243,3 +243,69 @@
     display: inline-block;
     margin-left: 6px;
 }
+/* Highlight backend development message */
+.hero-description .highlight-text {
+    color: #f2b36f;
+    font-weight: 700;
+}
+/* Improve About section spacing */
+.about-grid {
+    align-items: center;
+    gap: 48px;
+}
+
+.about-image-container {
+    align-self: center;
+    margin-top: 0;
+}
+
+.about-content {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+/* Fix excessive spacing in About section */
+.about-grid {
+    align-items: start;
+}
+
+.about-content {
+    align-self: start;
+}
+
+.about-image-container {
+    align-self: start;
+    margin-top: 0;
+}
+/* Slightly raise the profile image */
+@media (min-width: 769px) {
+    .about-image-container {
+        position: relative;
+        top: -60px;
+    }
+}
+/* Desktop image positioning */
+@media (min-width: 769px) {
+    .about-image-container {
+        position: relative;
+        top: -60px;
+    }
+}
+
+/* Mobile image positioning */
+@media (max-width: 768px) {
+    .about-image-container {
+        position: static;
+        top: auto;
+        margin-top: 0;
+    }
+
+    .about-grid {
+        gap: 28px;
+    }
+
+    .about-image-frame {
+        max-width: 320px;
+        margin: 0 auto;
+    }
+}
